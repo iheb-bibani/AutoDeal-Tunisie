@@ -1,42 +1,42 @@
 {
-  "started_at": "2026-12-01T11:34:14+00:00",
-  "finished_at": "2026-12-01T12:18:21+00:00",
+  "started_at": "2026-12-02T18:03:02+00:00",
+  "finished_at": "2026-12-02T18:48:37+00:00",
   "status": "success",
   "scrapers": {
     "tayara": {
       "script": "scrapers/scraper_tayara.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1343.7,
-      "finished_at": "2026-12-01T11:56:38+00:00"
+      "duration_seconds": 1376.5,
+      "finished_at": "2026-12-02T18:25:58+00:00"
     },
     "automobile": {
       "script": "scrapers/scraper_automobile.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1126.5,
-      "finished_at": "2026-12-01T12:15:26+00:00"
+      "duration_seconds": 1193.4,
+      "finished_at": "2026-12-02T18:45:54+00:00"
     },
     "automax": {
       "script": "scrapers/scraper_automax.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 60.4,
-      "finished_at": "2026-12-01T12:16:28+00:00"
+      "duration_seconds": 62.6,
+      "finished_at": "2026-12-02T18:46:58+00:00"
     },
     "sayyarat": {
       "script": "scrapers/scraper_sayyarat.py",
       "status": "failed",
       "returncode": 1,
-      "duration_seconds": 16.1,
-      "finished_at": "2026-12-01T12:16:47+00:00"
+      "duration_seconds": 16.0,
+      "finished_at": "2026-12-02T18:47:16+00:00"
     },
     "autocentral": {
       "script": "scrapers/scraper_autocentral.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 2.4,
-      "finished_at": "2026-12-01T12:16:51+00:00"
+      "duration_seconds": 2.5,
+      "finished_at": "2026-12-02T18:47:21+00:00"
     }
   },
   "processing": {
@@ -44,66 +44,66 @@
       "script": "core/merging_files.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.9,
-      "finished_at": "2026-12-01T12:16:54+00:00"
+      "duration_seconds": 0.8,
+      "finished_at": "2026-12-02T18:47:24+00:00"
     },
     "core/nettoyer_base.py": {
       "script": "core/nettoyer_base.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 3.0,
-      "finished_at": "2026-12-01T12:16:57+00:00"
+      "duration_seconds": 2.5,
+      "finished_at": "2026-12-02T18:47:26+00:00"
     },
     "core/enrichir_base_avance.py": {
       "script": "core/enrichir_base_avance.py",
       "status": "success",
       "returncode": 0,
       "duration_seconds": 0.6,
-      "finished_at": "2026-12-01T12:16:58+00:00"
+      "finished_at": "2026-12-02T18:47:27+00:00"
     },
     "core/modele_prediction.py": {
       "script": "core/modele_prediction.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 82.2,
-      "finished_at": "2026-12-01T12:18:20+00:00"
+      "duration_seconds": 68.5,
+      "finished_at": "2026-12-02T18:48:35+00:00"
     },
     "core/detect_deals.py": {
       "script": "core/detect_deals.py",
       "status": "success",
       "returncode": 0,
       "duration_seconds": 0.6,
-      "finished_at": "2026-12-01T12:18:21+00:00"
+      "finished_at": "2026-12-02T18:48:36+00:00"
     },
     "core/suivi_annonces.py": {
       "script": "core/suivi_annonces.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.8,
-      "finished_at": "2026-12-01T12:18:21+00:00"
+      "duration_seconds": 0.7,
+      "finished_at": "2026-12-02T18:48:37+00:00"
     }
   },
   "catalogues": {
     "autocentral": {
-      "liens_vus": 6,
+      "liens_vus": 5,
       "complet": true,
       "nouvelles": 0,
       "pages": null
     },
     "automobile": {
-      "liens_vus": 1812,
+      "liens_vus": 1829,
       "complet": false,
-      "nouvelles": 42,
+      "nouvelles": 67,
       "pages": 160
     },
     "tayara": {
-      "liens_vus": 1764,
+      "liens_vus": 1760,
       "complet": true,
-      "nouvelles": 330,
+      "nouvelles": 320,
       "pages": 59
     },
     "automax": {
-      "liens_vus": 446,
+      "liens_vus": 447,
       "complet": true,
       "nouvelles": 1,
       "pages": 39
