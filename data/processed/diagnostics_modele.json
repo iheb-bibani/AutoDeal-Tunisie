@@ -1,7 +1,7 @@
 {
-  "date_entrainement": "2026-12-04T12:10:18",
-  "n_annonces": 3045,
-  "n_vehicules_distincts": 2977,
+  "date_entrainement": "2026-12-05T04:49:03",
+  "n_annonces": 3014,
+  "n_vehicules_distincts": 2946,
   "n_folds": 5,
   "validation_croisee": "GroupKFold par véhicule (doublons inter-sources regroupés)",
   "fenetre_jours": 60,
@@ -25,141 +25,141 @@
   "candidats": [
     {
       "nom": "Ridge",
-      "mdape_pct": 10.81,
-      "mdae_dt": 5153,
-      "mae_dt": 10994
+      "mdape_pct": 10.97,
+      "mdae_dt": 5222,
+      "mae_dt": 11075
     },
     {
       "nom": "RandomForest",
-      "mdape_pct": 11.29,
-      "mdae_dt": 5379,
-      "mae_dt": 10654
+      "mdape_pct": 10.8,
+      "mdae_dt": 5289,
+      "mae_dt": 10599
     },
     {
       "nom": "HistGradientBoosting",
-      "mdape_pct": 9.79,
-      "mdae_dt": 4593,
-      "mae_dt": 9771
+      "mdape_pct": 9.76,
+      "mdae_dt": 4473,
+      "mae_dt": 9605
     },
     {
       "nom": "CatBoost",
-      "mdape_pct": 11.42,
-      "mdae_dt": 5131,
-      "mae_dt": 10414
+      "mdape_pct": 11.05,
+      "mdae_dt": 5103,
+      "mae_dt": 10357
     },
     {
       "nom": "LightGBM",
-      "mdape_pct": 11.12,
-      "mdae_dt": 5316,
-      "mae_dt": 10831
+      "mdape_pct": 11.18,
+      "mdae_dt": 5241,
+      "mae_dt": 10857
     },
     {
       "nom": "XGBoost",
-      "mdape_pct": 10.03,
-      "mdae_dt": 4958,
-      "mae_dt": 9809
+      "mdape_pct": 9.82,
+      "mdae_dt": 4851,
+      "mae_dt": 9803
     }
   ],
   "selection_robuste": {
     "shortlist": [
       {
         "nom": "HistGradientBoosting",
-        "score_robuste_pct": 12.56,
-        "erreur_production_pct": 9.9,
-        "erreur_stress_pct": 15.23
+        "score_robuste_pct": 12.49,
+        "erreur_production_pct": 10.09,
+        "erreur_stress_pct": 14.9
       },
       {
         "nom": "XGBoost",
-        "score_robuste_pct": 12.27,
-        "erreur_production_pct": 10.05,
-        "erreur_stress_pct": 14.49
+        "score_robuste_pct": 12.17,
+        "erreur_production_pct": 10.12,
+        "erreur_stress_pct": 14.21
       }
     ],
     "regle": "erreur de production (5 CV groupées + 3 holdouts temporels) ; garde-fou : stress-tests (GroupKFold marque-modèle + sources pondérées) ≤ meilleur +15% ; quasi ex-aequo départagé par les stress-tests",
-    "raison": "quasi ex-aequo en production (10.05% vs 9.90%, bruit 0.31%) : nettement meilleur aux stress-tests (14.49% vs 15.23%)"
+    "raison": "quasi ex-aequo en production (10.12% vs 10.09%, bruit 0.38%) : nettement meilleur aux stress-tests (14.21% vs 14.90%)"
   },
   "validation_robuste": {
     "groupkfold_marque_modele": {
-      "mae": 12252.698275862069,
-      "mdae": 7179.60546875,
-      "mdape": 0.14960460805084747
+      "mae": 12955.63189928122,
+      "mdae": 6934.755859375,
+      "mdape": 0.14986587176579302
     },
     "time_holdout_20pct": {
-      "mae": 10227.216001719773,
-      "mdae": 4974.6328125,
-      "mdape": 0.10229412286931819
+      "mae": 10253.70252931211,
+      "mdae": 5028.966796875,
+      "mdape": 0.10479851348784194
     },
     "source_holdout": [
       {
         "source": "automobile.tn",
-        "n_test": 1939,
-        "mae": 19292.79486395613,
-        "mdae": 8191.421875,
-        "mdape": 0.1480137152777778
+        "n_test": 1917,
+        "mae": 18844.051000811,
+        "mdae": 7833.4453125,
+        "mdape": 0.14100029358037577
       },
       {
         "source": "tayara.tn",
-        "n_test": 983,
-        "mae": 10154.9111328125,
-        "mdae": 4470.40625,
-        "mdape": 0.125034765625
+        "n_test": 978,
+        "mae": 10395.086575560774,
+        "mdae": 4478.87451171875,
+        "mdape": 0.12133019080528845
       }
     ]
   },
   "validation_finalistes": {
     "HistGradientBoosting": {
       "groupkfold_marque_modele": {
-        "mae": 12913.539804275877,
-        "mdae": 7332.084077835534,
-        "mdape": 0.1546953737444187
+        "mae": 12897.54639691872,
+        "mdae": 6825.896737755564,
+        "mdape": 0.14871247880569294
       },
       "time_holdout_20pct": {
-        "mae": 10847.53419408618,
-        "mdae": 4883.963788243098,
-        "mdape": 0.1017796095314656
+        "mae": 10654.921742408898,
+        "mdae": 5305.7517843450405,
+        "mdape": 0.10426913656834338
       },
       "source_holdout": [
         {
           "source": "automobile.tn",
-          "n_test": 1939,
-          "mae": 18643.362025555998,
-          "mdae": 8632.49789040612,
-          "mdape": 0.15194622068617197
+          "n_test": 1917,
+          "mae": 18219.32429801659,
+          "mdae": 8222.800032484593,
+          "mdape": 0.15546775266622365
         },
         {
           "source": "tayara.tn",
-          "n_test": 983,
-          "mae": 11336.47612228226,
-          "mdae": 4836.4414092115185,
-          "mdape": 0.14558873448212775
+          "n_test": 978,
+          "mae": 11648.916658097402,
+          "mdae": 4945.050219386278,
+          "mdape": 0.137075495112796
         }
       ]
     },
     "XGBoost": {
       "groupkfold_marque_modele": {
-        "mae": 12252.698275862069,
-        "mdae": 7179.60546875,
-        "mdape": 0.14960460805084747
+        "mae": 12955.63189928122,
+        "mdae": 6934.755859375,
+        "mdape": 0.14986587176579302
       },
       "time_holdout_20pct": {
-        "mae": 10227.216001719773,
-        "mdae": 4974.6328125,
-        "mdape": 0.10229412286931819
+        "mae": 10253.70252931211,
+        "mdae": 5028.966796875,
+        "mdape": 0.10479851348784194
       },
       "source_holdout": [
         {
           "source": "automobile.tn",
-          "n_test": 1939,
-          "mae": 19292.79486395613,
-          "mdae": 8191.421875,
-          "mdape": 0.1480137152777778
+          "n_test": 1917,
+          "mae": 18844.051000811,
+          "mdae": 7833.4453125,
+          "mdape": 0.14100029358037577
         },
         {
           "source": "tayara.tn",
-          "n_test": 983,
-          "mae": 10154.9111328125,
-          "mdae": 4470.40625,
-          "mdape": 0.125034765625
+          "n_test": 978,
+          "mae": 10395.086575560774,
+          "mdae": 4478.87451171875,
+          "mdape": 0.12133019080528845
         }
       ]
     }
@@ -167,39 +167,39 @@
   "stabilite_finalistes": {
     "HistGradientBoosting": {
       "kfold_seeds_pct": [
-        9.59,
-        9.62,
+        9.82,
         9.79,
-        9.84,
-        9.65
+        9.76,
+        9.83,
+        9.99
       ],
       "time_holdouts_pct": [
-        10.05,
-        10.18,
-        10.48
+        10.32,
+        10.43,
+        10.78
       ],
-      "moyenne_pct": 9.9,
-      "ecart_type_pct": 0.31,
-      "min_pct": 9.59,
-      "max_pct": 10.48
+      "moyenne_pct": 10.09,
+      "ecart_type_pct": 0.38,
+      "min_pct": 9.76,
+      "max_pct": 10.78
     },
     "XGBoost": {
       "kfold_seeds_pct": [
-        9.87,
-        9.94,
-        10.03,
-        9.87,
-        10.0
+        10.19,
+        9.91,
+        9.82,
+        9.99,
+        10.07
       ],
       "time_holdouts_pct": [
-        9.91,
-        10.23,
-        10.56
+        10.11,
+        10.48,
+        10.36
       ],
-      "moyenne_pct": 10.05,
-      "ecart_type_pct": 0.23,
-      "min_pct": 9.87,
-      "max_pct": 10.56
+      "moyenne_pct": 10.12,
+      "ecart_type_pct": 0.22,
+      "min_pct": 9.82,
+      "max_pct": 10.48
     }
   },
   "diagnostic_boite_vitesses": {
@@ -217,10 +217,10 @@
         "automatique": 3
       },
       "automobile.tn": {
-        "n": 1981,
+        "n": 1957,
         "pct_renseigne": 44.6,
         "manuelle": 0,
-        "automatique": 884
+        "automatique": 873
       },
       "sayyaratn.com": {
         "n": 8,
@@ -229,27 +229,27 @@
         "automatique": 2
       },
       "tayara.tn": {
-        "n": 1020,
+        "n": 1013,
         "pct_renseigne": 98.9,
-        "manuelle": 734,
-        "automatique": 275
+        "manuelle": 728,
+        "automatique": 274
       }
     },
     "modeles": {
       "HistGradientBoosting": {
-        "avec_boite": 9.79,
-        "sans_boite": 9.94
+        "avec_boite": 9.76,
+        "sans_boite": 9.71
       },
       "XGBoost": {
-        "avec_boite": 10.03,
-        "sans_boite": 10.33
+        "avec_boite": 9.82,
+        "sans_boite": 9.95
       }
     }
   },
   "diagnostic_zone_economique": {
-    "production_sans_zone_mdape_pct": 10.03,
-    "avec_zone_mdape_pct": 10.06,
-    "gain_zone_points": -0.03,
+    "production_sans_zone_mdape_pct": 9.82,
+    "avec_zone_mdape_pct": 9.99,
+    "gain_zone_points": -0.17,
     "decision": "Zone exclue de la production tant que le gain n'est pas stable en source-holdout.",
     "par_source": [
       {
@@ -266,8 +266,8 @@
       },
       {
         "source": "automobile.tn",
-        "n": 1981,
-        "part_grand_tunis_pct": 68.6,
+        "n": 1957,
+        "part_grand_tunis_pct": 68.3,
         "prix_median_dt": 57000
       },
       {
@@ -278,8 +278,8 @@
       },
       {
         "source": "tayara.tn",
-        "n": 1020,
-        "part_grand_tunis_pct": 58.0,
+        "n": 1013,
+        "part_grand_tunis_pct": 57.9,
         "prix_median_dt": 35000
       }
     ]
@@ -288,62 +288,62 @@
     "niveau_cible_pct": 80,
     "in_sample": {
       "couverture_pct": 80.2,
-      "largeur_relative_mediane_pct": 43.5,
-      "n": 3045
+      "largeur_relative_mediane_pct": 45.1,
+      "n": 3014
     },
     "prospectif": {
-      "couverture_pct": 78.1,
-      "largeur_relative_mediane_pct": 46.8,
-      "n": 611,
+      "couverture_pct": 78.5,
+      "largeur_relative_mediane_pct": 45.4,
+      "n": 641,
       "coupure": "2026-11-23"
     },
     "calibration": {
       "niveau": 0.8,
       "echelle": "log-prix",
       "global": {
-        "q_bas": -0.21912420659749093,
-        "q_haut": 0.2272645425819969,
-        "n": 3045
+        "q_bas": -0.21880165299318158,
+        "q_haut": 0.23412465020429976,
+        "n": 3014
       },
       "par_tranche": {
         "< 15k": {
-          "q_bas": -0.34102888719780317,
-          "q_haut": 0.374732831016803,
-          "n": 288,
+          "q_bas": -0.37636504987648545,
+          "q_haut": 0.40031206542178305,
+          "n": 270,
           "regroupe_avec": [
             "< 15k",
             "15–25k"
           ]
         },
         "15–25k": {
-          "q_bas": -0.2975178937713125,
-          "q_haut": 0.3008422154081226,
-          "n": 242
+          "q_bas": -0.3150366709773975,
+          "q_haut": 0.39660246195106347,
+          "n": 225
         },
         "25–35k": {
-          "q_bas": -0.24003445308808308,
-          "q_haut": 0.21041540563983294,
-          "n": 542
+          "q_bas": -0.23261255884548038,
+          "q_haut": 0.24321604367397032,
+          "n": 534
         },
         "35–50k": {
-          "q_bas": -0.19358259525071966,
-          "q_haut": 0.2019742290459236,
-          "n": 848
+          "q_bas": -0.19297875076914112,
+          "q_haut": 0.2081046164121647,
+          "n": 871
         },
         "50–75k": {
-          "q_bas": -0.20139177404091477,
-          "q_haut": 0.22499797304233518,
-          "n": 695
+          "q_bas": -0.21631158349165905,
+          "q_haut": 0.22797726158899329,
+          "n": 680
         },
         "75–100k": {
-          "q_bas": -0.2249539181639058,
-          "q_haut": 0.24169788843828321,
-          "n": 266
+          "q_bas": -0.23654806323808464,
+          "q_haut": 0.21431215174661275,
+          "n": 261
         },
         "100k +": {
-          "q_bas": -0.2156764631475692,
-          "q_haut": 0.23858594348173537,
-          "n": 406
+          "q_bas": -0.19590176938994994,
+          "q_haut": 0.2502513054637122,
+          "n": 398
         }
       }
     }
