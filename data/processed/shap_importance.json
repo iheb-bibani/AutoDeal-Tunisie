@@ -1,57 +1,57 @@
 {
-  "modele": "HistGradientBoostingRegressor",
+  "modele": "XGBRegressor",
   "status": "ok",
   "n_lignes": 120,
   "echelle": "log-prix",
   "importances": [
     {
-      "feature": "Age_Vehicule",
-      "pct": 34.8
-    },
-    {
       "feature": "Modèle",
-      "pct": 22.6
-    },
-    {
-      "feature": "Cylindree",
-      "pct": 19.3
-    },
-    {
-      "feature": "Km_Par_An",
-      "pct": 6.9
-    },
-    {
-      "feature": "Age_Carre",
-      "pct": 5.3
-    },
-    {
-      "feature": "Marque",
-      "pct": 4.4
-    },
-    {
-      "feature": "Kilométrage",
-      "pct": 3.6
-    },
-    {
-      "feature": "Log_Kilometrage",
-      "pct": 1.4
-    },
-    {
-      "feature": "Boite_Vitesse",
-      "pct": 1.0
+      "pct": 21.7
     },
     {
       "feature": "Energie",
-      "pct": 0.7
+      "pct": 18.9
+    },
+    {
+      "feature": "Marque",
+      "pct": 14.2
+    },
+    {
+      "feature": "Age_Vehicule",
+      "pct": 14.0
     },
     {
       "feature": "Puissance_Fiscale",
-      "pct": 0.0
+      "pct": 11.9
     },
     {
       "feature": "Segment_Vehicule",
-      "pct": 0.0
+      "pct": 6.6
+    },
+    {
+      "feature": "Kilométrage",
+      "pct": 5.1
+    },
+    {
+      "feature": "Boite_Vitesse",
+      "pct": 2.3
+    },
+    {
+      "feature": "Km_Par_An",
+      "pct": 1.9
+    },
+    {
+      "feature": "Cylindree",
+      "pct": 1.8
+    },
+    {
+      "feature": "Age_Carre",
+      "pct": 1.0
+    },
+    {
+      "feature": "Log_Kilometrage",
+      "pct": 0.6
     }
   ],
-  "date_calcul": "2026-12-06T04:30:08"
+  "date_calcul": "2026-12-07T04:47:20"
 }
