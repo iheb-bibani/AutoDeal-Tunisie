@@ -6,43 +6,43 @@
   "importances": [
     {
       "feature": "Age_Vehicule",
-      "pct": 30.5
+      "pct": 32.1
     },
     {
       "feature": "Modèle",
-      "pct": 26.4
+      "pct": 26.1
     },
     {
       "feature": "Cylindree",
-      "pct": 20.2
+      "pct": 19.2
     },
     {
       "feature": "Km_Par_An",
-      "pct": 7.2
+      "pct": 6.6
     },
     {
       "feature": "Kilométrage",
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "feature": "Age_Carre",
-      "pct": 4.2
+      "pct": 4.3
     },
     {
       "feature": "Marque",
-      "pct": 4.0
+      "pct": 3.9
     },
     {
       "feature": "Log_Kilometrage",
-      "pct": 1.4
+      "pct": 1.2
     },
     {
       "feature": "Boite_Vitesse",
-      "pct": 0.9
+      "pct": 1.1
     },
     {
       "feature": "Energie",
-      "pct": 0.6
+      "pct": 0.8
     },
     {
       "feature": "Puissance_Fiscale",
@@ -53,5 +53,5 @@
       "pct": 0.0
     }
   ],
-  "date_calcul": "2026-12-16T10:52:53"
+  "date_calcul": "2026-12-17T03:48:49"
 }
