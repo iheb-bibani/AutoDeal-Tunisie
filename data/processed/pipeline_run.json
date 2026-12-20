@@ -1,42 +1,42 @@
 {
-  "started_at": "2026-12-19T01:56:47+00:00",
-  "finished_at": "2026-12-19T02:39:05+00:00",
+  "started_at": "2026-12-20T01:44:52+00:00",
+  "finished_at": "2026-12-20T02:24:31+00:00",
   "status": "success",
   "scrapers": {
     "tayara": {
       "script": "scrapers/scraper_tayara.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1249.7,
-      "finished_at": "2026-12-19T02:17:37+00:00"
+      "duration_seconds": 1193.9,
+      "finished_at": "2026-12-20T02:04:46+00:00"
     },
     "automobile": {
       "script": "scrapers/scraper_automobile.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1065.7,
-      "finished_at": "2026-12-19T02:35:25+00:00"
+      "duration_seconds": 1071.5,
+      "finished_at": "2026-12-20T02:22:39+00:00"
     },
     "automax": {
       "script": "scrapers/scraper_automax.py",
-      "status": "success",
-      "returncode": 0,
-      "duration_seconds": 96.2,
-      "finished_at": "2026-12-19T02:37:03+00:00"
+      "status": "failed",
+      "returncode": 1,
+      "duration_seconds": 1.1,
+      "finished_at": "2026-12-20T02:22:42+00:00"
     },
     "sayyarat": {
       "script": "scrapers/scraper_sayyarat.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 37.1,
-      "finished_at": "2026-12-19T02:37:42+00:00"
+      "duration_seconds": 34.7,
+      "finished_at": "2026-12-20T02:23:19+00:00"
     },
     "autocentral": {
       "script": "scrapers/scraper_autocentral.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1.8,
-      "finished_at": "2026-12-19T02:37:46+00:00"
+      "duration_seconds": 2.4,
+      "finished_at": "2026-12-20T02:23:23+00:00"
     }
   },
   "processing": {
@@ -44,57 +44,51 @@
       "script": "core/merging_files.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.9,
-      "finished_at": "2026-12-19T02:37:49+00:00"
+      "duration_seconds": 0.8,
+      "finished_at": "2026-12-20T02:23:26+00:00"
     },
     "core/nettoyer_base.py": {
       "script": "core/nettoyer_base.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 2.8,
-      "finished_at": "2026-12-19T02:37:52+00:00"
+      "duration_seconds": 2.3,
+      "finished_at": "2026-12-20T02:23:28+00:00"
     },
     "core/enrichir_base_avance.py": {
       "script": "core/enrichir_base_avance.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.6,
-      "finished_at": "2026-12-19T02:37:52+00:00"
+      "duration_seconds": 0.5,
+      "finished_at": "2026-12-20T02:23:29+00:00"
     },
     "core/modele_prediction.py": {
       "script": "core/modele_prediction.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 71.1,
-      "finished_at": "2026-12-19T02:39:03+00:00"
+      "duration_seconds": 61.0,
+      "finished_at": "2026-12-20T02:24:30+00:00"
     },
     "core/detect_deals.py": {
       "script": "core/detect_deals.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.6,
-      "finished_at": "2026-12-19T02:39:04+00:00"
+      "duration_seconds": 0.5,
+      "finished_at": "2026-12-20T02:24:30+00:00"
     },
     "core/suivi_annonces.py": {
       "script": "core/suivi_annonces.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.8,
-      "finished_at": "2026-12-19T02:39:05+00:00"
+      "duration_seconds": 0.7,
+      "finished_at": "2026-12-20T02:24:31+00:00"
     }
   },
   "catalogues": {
-    "automobile": {
-      "liens_vus": 1850,
-      "complet": false,
-      "nouvelles": 42,
-      "pages": 160
-    },
-    "autocentral": {
-      "liens_vus": 5,
+    "tayara": {
+      "liens_vus": 1724,
       "complet": true,
-      "nouvelles": 0,
-      "pages": null
+      "nouvelles": 288,
+      "pages": 58
     },
     "sayyarat": {
       "liens_vus": 50,
@@ -102,17 +96,17 @@
       "nouvelles": 0,
       "pages": null
     },
-    "tayara": {
-      "liens_vus": 1733,
-      "complet": true,
-      "nouvelles": 293,
-      "pages": 58
+    "automobile": {
+      "liens_vus": 1860,
+      "complet": false,
+      "nouvelles": 32,
+      "pages": 160
     },
-    "automax": {
-      "liens_vus": 448,
+    "autocentral": {
+      "liens_vus": 5,
       "complet": true,
       "nouvelles": 0,
-      "pages": 39
+      "pages": null
     }
   }
 }
