@@ -1,42 +1,42 @@
 {
-  "started_at": "2026-12-25T02:56:19+00:00",
-  "finished_at": "2026-12-25T03:37:30+00:00",
+  "started_at": "2026-12-26T02:48:42+00:00",
+  "finished_at": "2026-12-26T03:31:29+00:00",
   "status": "success",
   "scrapers": {
     "tayara": {
       "script": "scrapers/scraper_tayara.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1274.9,
-      "finished_at": "2026-12-25T03:17:34+00:00"
+      "duration_seconds": 1305.5,
+      "finished_at": "2026-12-26T03:10:27+00:00"
     },
     "automobile": {
       "script": "scrapers/scraper_automobile.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1001.9,
-      "finished_at": "2026-12-25T03:34:18+00:00"
+      "duration_seconds": 1024.0,
+      "finished_at": "2026-12-26T03:27:33+00:00"
     },
     "automax": {
       "script": "scrapers/scraper_automax.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 53.7,
-      "finished_at": "2026-12-25T03:35:14+00:00"
+      "duration_seconds": 109.7,
+      "finished_at": "2026-12-26T03:29:25+00:00"
     },
     "sayyarat": {
       "script": "scrapers/scraper_sayyarat.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 35.1,
-      "finished_at": "2026-12-25T03:35:51+00:00"
+      "duration_seconds": 32.0,
+      "finished_at": "2026-12-26T03:29:59+00:00"
     },
     "autocentral": {
       "script": "scrapers/scraper_autocentral.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 2.3,
-      "finished_at": "2026-12-25T03:35:55+00:00"
+      "duration_seconds": 2.4,
+      "finished_at": "2026-12-26T03:30:03+00:00"
     }
   },
   "processing": {
@@ -44,50 +44,50 @@
       "script": "core/merging_files.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 1.1,
-      "finished_at": "2026-12-25T03:35:58+00:00"
+      "duration_seconds": 1.0,
+      "finished_at": "2026-12-26T03:30:07+00:00"
     },
     "core/nettoyer_base.py": {
       "script": "core/nettoyer_base.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 3.7,
-      "finished_at": "2026-12-25T03:36:02+00:00"
+      "duration_seconds": 3.1,
+      "finished_at": "2026-12-26T03:30:10+00:00"
     },
     "core/enrichir_base_avance.py": {
       "script": "core/enrichir_base_avance.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.7,
-      "finished_at": "2026-12-25T03:36:03+00:00"
+      "duration_seconds": 0.6,
+      "finished_at": "2026-12-26T03:30:10+00:00"
     },
     "core/modele_prediction.py": {
       "script": "core/modele_prediction.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 85.1,
-      "finished_at": "2026-12-25T03:37:28+00:00"
+      "duration_seconds": 77.3,
+      "finished_at": "2026-12-26T03:31:28+00:00"
     },
     "core/detect_deals.py": {
       "script": "core/detect_deals.py",
       "status": "success",
       "returncode": 0,
-      "duration_seconds": 0.7,
-      "finished_at": "2026-12-25T03:37:29+00:00"
+      "duration_seconds": 0.6,
+      "finished_at": "2026-12-26T03:31:28+00:00"
     },
     "core/suivi_annonces.py": {
       "script": "core/suivi_annonces.py",
       "status": "success",
       "returncode": 0,
       "duration_seconds": 1.0,
-      "finished_at": "2026-12-25T03:37:30+00:00"
+      "finished_at": "2026-12-26T03:31:29+00:00"
     }
   },
   "catalogues": {
     "automobile": {
-      "liens_vus": 1848,
+      "liens_vus": 1844,
       "complet": false,
-      "nouvelles": 22,
+      "nouvelles": 33,
       "pages": 160
     },
     "autocentral": {
@@ -97,15 +97,15 @@
       "pages": null
     },
     "sayyarat": {
-      "liens_vus": 50,
+      "liens_vus": 49,
       "complet": true,
       "nouvelles": 0,
       "pages": null
     },
     "tayara": {
-      "liens_vus": 1705,
+      "liens_vus": 1691,
       "complet": true,
-      "nouvelles": 299,
+      "nouvelles": 298,
       "pages": 57
     },
     "automax": {
