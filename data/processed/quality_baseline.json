@@ -1,11 +1,11 @@
 {
-  "total": 3011,
+  "total": 2902,
   "par_source": {
-    "tayara": 1686,
-    "automax": 469,
-    "automobile": 1840,
+    "tayara": 1666,
+    "automax": 449,
+    "automobile": 7257,
     "sayyarat": 48,
-    "autocentral": 5
+    "autocentral": 1
   },
-  "updated": "2026-12-27T02:59:01+00:00"
+  "updated": "2026-12-31T03:54:59+00:00"
 }
