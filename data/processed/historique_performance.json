@@ -16397,5 +16397,126 @@
       }
     },
     "drift": []
+  },
+  {
+    "date": "2027-01-01T04:22:54+00:00",
+    "mdape_global": 9.62,
+    "mdape_par_tranche": {
+      "< 15k": 46.19,
+      "15–25k": 12.91,
+      "25–35k": 9.05,
+      "35–50k": 7.54,
+      "50–75k": 10.32,
+      "75–100k": 10.44,
+      "100k +": 12.04
+    },
+    "performance": {
+      "n": 2965,
+      "mdape_pct": 9.62,
+      "mdae_dt": 4505.0,
+      "mae_dt": 10096.0,
+      "p90_erreur_pct": 33.09,
+      "dans_5pct": 27.9,
+      "dans_10pct": 51.0,
+      "dans_15pct": 66.5,
+      "biais_median_pct": 0.55
+    },
+    "performance_par_tranche": {
+      "< 15k": {
+        "n": 75,
+        "mdape_pct": 46.19,
+        "mdae_dt": 4912.0,
+        "mae_dt": 10356.0,
+        "p90_erreur_pct": 347.24,
+        "dans_5pct": 10.7,
+        "dans_10pct": 13.3,
+        "dans_15pct": 18.7,
+        "biais_median_pct": 42.99
+      },
+      "15–25k": {
+        "n": 254,
+        "mdape_pct": 12.91,
+        "mdae_dt": 2878.0,
+        "mae_dt": 4880.0,
+        "p90_erreur_pct": 44.56,
+        "dans_5pct": 24.0,
+        "dans_10pct": 42.1,
+        "dans_15pct": 55.9,
+        "biais_median_pct": 7.17
+      },
+      "25–35k": {
+        "n": 569,
+        "mdape_pct": 9.05,
+        "mdae_dt": 2804.0,
+        "mae_dt": 4381.0,
+        "p90_erreur_pct": 30.72,
+        "dans_5pct": 30.9,
+        "dans_10pct": 53.1,
+        "dans_15pct": 68.5,
+        "biais_median_pct": 3.76
+      },
+      "35–50k": {
+        "n": 784,
+        "mdape_pct": 7.54,
+        "mdae_dt": 3328.0,
+        "mae_dt": 4719.0,
+        "p90_erreur_pct": 23.46,
+        "dans_5pct": 31.1,
+        "dans_10pct": 62.5,
+        "dans_15pct": 78.8,
+        "biais_median_pct": 1.06
+      },
+      "50–75k": {
+        "n": 577,
+        "mdape_pct": 10.32,
+        "mdae_dt": 6430.0,
+        "mae_dt": 8395.0,
+        "p90_erreur_pct": 28.03,
+        "dans_5pct": 26.2,
+        "dans_10pct": 48.7,
+        "dans_15pct": 65.0,
+        "biais_median_pct": -3.24
+      },
+      "75–100k": {
+        "n": 258,
+        "mdape_pct": 10.44,
+        "mdae_dt": 8880.0,
+        "mae_dt": 12671.0,
+        "p90_erreur_pct": 32.55,
+        "dans_5pct": 27.9,
+        "dans_10pct": 47.7,
+        "dans_15pct": 67.1,
+        "biais_median_pct": -3.52
+      },
+      "100k +": {
+        "n": 448,
+        "mdape_pct": 12.04,
+        "mdae_dt": 17514.0,
+        "mae_dt": 30386.0,
+        "p90_erreur_pct": 38.19,
+        "dans_5pct": 25.4,
+        "dans_10pct": 44.6,
+        "dans_15pct": 58.3,
+        "biais_median_pct": -5.57
+      }
+    },
+    "instantane": {
+      "n": 2965,
+      "prix_median": 45500.0,
+      "age_median": 8.0,
+      "km_median": 113000.0,
+      "mix_sources": {
+        "automobile.tn": 64.4,
+        "tayara.tn": 34.6,
+        "AutoMax": 0.9,
+        "sayyaratn.com": 0.1
+      },
+      "completude": {
+        "Prix": 100.0,
+        "Marque": 100.0,
+        "Modèle": 99.6
+      }
+    },
+    "drift": []
   }
 ]
